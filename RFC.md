@@ -1,5 +1,7 @@
 [RFC1459 日本語訳](https://pentan.info/doc/rfc/j1459.html)
 
+[RFC1459 日本語訳](https://jbpe.tripod.com/rfcj/rfc1459.j.sjis.txt)
+
 [RFC 2810 - Internet Relay Chat: Architecture 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc2810.html)
 
 [RFC 2811 - Internet Relay Chat: Channel Management 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc2811.html)
