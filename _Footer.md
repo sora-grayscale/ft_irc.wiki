@@ -1,1 +1,0 @@
-[RFC](https://github.com/sora-grayscale/ft_irc/wiki/RFC)
