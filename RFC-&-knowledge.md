@@ -11,3 +11,5 @@
 [RFC 2813 - Internet Relay Chat: Server Protocol 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc2813.html)
 
 [IRCの概要から簡易クライアント作成(Python3)まで](https://qiita.com/takesyhi/items/cfde655f5769286a770a)
+
+[RFC から読めない IRC](https://yoshino.tripod.com/73th/data/irccode.htm)
