@@ -2,13 +2,23 @@
 
 [RFC1459 日本語訳](https://jbpe.tripod.com/rfcj/rfc1459.j.sjis.txt)
 
+[RFC1459 日本語訳](https://solareenlo.com/rfc1459/)
+
 [RFC 2810 - Internet Relay Chat: Architecture 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc2810.html)
+
+[RFC2810 日本語訳](https://solareenlo.com/rfc2810/)
 
 [RFC 2811 - Internet Relay Chat: Channel Management 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc2811.html)
 
+[RFC2811 日本語訳](https://solareenlo.com/rfc2811/)
+
 [RFC 2812 - Internet Relay Chat: Client Protocol 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc2812.html)
 
+[RFC2812 日本語訳](https://solareenlo.com/rfc2812/)
+
 [RFC 2813 - Internet Relay Chat: Server Protocol 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc2813.html)
+
+[RFC2813 日本語訳](https://solareenlo.com/rfc2813/)
 
 [IRCの概要から簡易クライアント作成(Python3)まで](https://qiita.com/takesyhi/items/cfde655f5769286a770a)
 
