@@ -23,3 +23,6 @@
 [IRCの概要から簡易クライアント作成(Python3)まで](https://qiita.com/takesyhi/items/cfde655f5769286a770a)
 
 [RFC から読めない IRC](https://yoshino.tripod.com/73th/data/irccode.htm)
+
+
+[cap](https://hackage.haskell.org/package/irc-core-2.12/docs/Irc-Message.html#t:CapCmd)
