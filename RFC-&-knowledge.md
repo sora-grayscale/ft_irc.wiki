@@ -25,4 +25,6 @@
 [RFC から読めない IRC](https://yoshino.tripod.com/73th/data/irccode.htm)
 
 
+[irc v3の公式っぽいやつ](https://ircv3.net/)
 [cap](https://hackage.haskell.org/package/irc-core-2.12/docs/Irc-Message.html#t:CapCmd)
+→irc v3の実装において使われるコマンドっぽい
